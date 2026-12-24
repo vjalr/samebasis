@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samebasis"
+version = "0.1.0"
+description = "Put supplier quotes on the same basis and see who is really cheapest at your quantity."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Vijay Kondusamy Rathakrishnan"}]
+urls = {Homepage = "https://github.com/vjalr/samebasis"}
+
+[project.scripts]
+samebasis = "samebasis.cli:main"
+
+[tool.setuptools]
+packages = ["samebasis"]

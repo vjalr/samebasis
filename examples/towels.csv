@@ -1,0 +1,5 @@
+supplier,price,currency,per,from_qty,pack,freight,tax_rate,tax_included
+North Mill,31.20,EUR,12,1,12,18,25.5,no
+North Mill,26.40,EUR,12,240,12,18,25.5,no
+Harbour Linen,3.05,EUR,1,1,1,0,25.5,yes
+Blue Loom,205,INR,1,200,50,4000,25.5,
