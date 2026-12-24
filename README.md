@@ -60,6 +60,10 @@ It also notices when ordering more costs less, for example 100 units at a price 
 - Exchange rates are the ones you type in.
 - An empty `per`, `from_qty` or `pack` counts as 1, so check those yourself.
 
+## Similar tools
+
+Several exist. [open-docket](https://github.com/gencodiv/open-docket) also ranks quotes by landed cost, and [quote-compare](https://github.com/ali-dazai/quote-compare) reads quotes from PDFs and scans. samebasis is for typed-in quotes with gaps: it keeps each unknown as a range and names a winner only when no answer could change it.
+
 ## Run the tests
 
 ```bash
